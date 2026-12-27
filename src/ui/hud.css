@@ -1,0 +1,37 @@
+@font-face { font-family: "Inter Tight"; src: url("/assets/fonts/InterTight.ttf"); font-weight: 100 900; }
+body { font-family: "Inter Tight", sans-serif; color: #fff; user-select: none; }
+.hud { position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; text-shadow: 0 0.06rem 0.18rem rgba(0, 0, 0, 0.55); }
+.hud svg { overflow: visible; }
+.place { position: absolute; left: 1.42rem; top: 1.9rem; }
+.region { display: flex; align-items: center; gap: 0.42rem; font-size: 0.52rem; font-weight: 700; letter-spacing: 0.075rem; }
+.region svg { width: 0.92rem; height: 0.75rem; }
+.trail { font-size: 1.24rem; font-weight: 700; line-height: 1.32; margin-top: 0.12rem; white-space: nowrap; }
+.facts { display: flex; align-items: center; gap: 0.82rem; font-size: 0.62rem; font-weight: 600; margin-top: 0.18rem; }
+.facts b { font-weight: 600; }
+.lift { display: flex; align-items: center; gap: 0.28rem; }
+.lift svg { width: 0.62rem; height: 0.44rem; }
+.compass { position: absolute; left: 50%; top: 1.55rem; width: 10.4rem; height: 1.3rem; margin-left: -5.25rem; overflow: hidden; }
+.strip { position: absolute; left: 50%; top: 0; }
+.strip span { position: absolute; top: 0.42rem; width: 2rem; margin-left: -1rem; text-align: center; font-size: 0.5rem; font-weight: 600; line-height: 0.8rem; }
+.strip i { position: absolute; top: 0.74rem; width: 0.07rem; height: 0.18rem; background: rgba(255, 255, 255, 0.75); }
+.mark { position: absolute; left: 50%; top: 0.1rem; width: 0.07rem; height: 0.36rem; margin-left: -0.035rem; background: #fff; }
+.goal { position: absolute; left: 0; right: 0; top: 2.92rem; display: flex; justify-content: center; align-items: center; gap: 0.42rem; font-size: 0.62rem; font-weight: 600; }
+.goal svg { width: 0.62rem; height: 0.62rem; }
+.chart { position: absolute; left: 1.1rem; bottom: 2.2rem; width: 10rem; height: 10rem; }
+.disc { position: absolute; left: 0.33rem; top: 0.33rem; width: 9.34rem; height: 9.34rem; border-radius: 50%; overflow: hidden; background: #3a332d; }
+.sheet { position: absolute; left: 50%; top: 50%; width: 60rem; height: 60rem; background-image: url("/assets/ui/map.png"); background-size: 100% 100%; }
+.over { position: absolute; left: 0; top: 0; width: 10rem; height: 10rem; }
+.n { position: absolute; left: 5rem; top: 5rem; width: 1rem; margin-left: -0.5rem; margin-top: -0.5rem; line-height: 1rem; text-align: center; font-size: 0.58rem; font-weight: 700; }
+.dial { position: absolute; right: 1.2rem; bottom: 1.8rem; width: 10.83rem; height: 10.83rem; }
+.dial > svg { position: absolute; left: 0; top: 0; width: 10.83rem; height: 10.83rem; }
+.mph { position: absolute; left: 0; right: 0; top: 3.42rem; text-align: center; font-size: 3rem; line-height: 3rem; font-weight: 700; letter-spacing: -0.06rem; }
+.unit { position: absolute; left: 0; right: 0; top: 6.62rem; text-align: center; font-size: 0.78rem; line-height: 0.9rem; font-weight: 600; }
+.gear { position: absolute; left: 2.95rem; top: 6.35rem; width: 1rem; text-align: center; font-size: 0.68rem; line-height: 0.9rem; font-weight: 700; }
+.rpm { position: absolute; left: 0; right: 0; top: 2.52rem; text-align: center; font-size: 0.42rem; font-weight: 600; }
+.tank { position: absolute; left: 3.15rem; top: 7.98rem; display: flex; align-items: center; gap: 0.38rem; }
+.tank svg { width: 0.75rem; height: 0.75rem; }
+.bar { width: 3.05rem; height: 0.24rem; background: rgba(255, 255, 255, 0.28); }
+.bar div { height: 100%; background: #fff; }
+.under { position: absolute; left: 0; right: 0; top: 9.2rem; display: flex; justify-content: center; gap: 0.75rem; font-size: 0.6rem; font-weight: 600; }
+.stats { position: absolute; left: 0; right: 0; bottom: 0.4rem; text-align: center; font-size: 0.5rem; font-weight: 500; opacity: 0.85; }
+.veil { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background: #0b0807; }

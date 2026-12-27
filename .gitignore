@@ -1,0 +1,14 @@
+/.clay/
+/.agents/
+/AGENTS.md
+/renders/
+/dist/
+/thumbnail*.png
+/tools/sound-sources/
+/tools/creek.mjs
+/tools/sound.mjs
+/assets/audio/*.ogg
+/assets/audio/*.wav
+*.log
+.env
+.env.*
