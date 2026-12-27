@@ -29,6 +29,8 @@ clay run
 | M | Toggle sound |
 | F2 | Toggle performance statistics |
 
+![Gameplay from the chase camera on Rustwater Canyon Trail](docs/gameplay.png)
+
 ## Development
 
 The entry point is `main.ts`. Vehicle physics and driving controls live in `src/truck`, terrain and vegetation in `src/world`, and camera and render passes in `src/film`. Editable model sources are in `models`. The game runs with the included assets.
