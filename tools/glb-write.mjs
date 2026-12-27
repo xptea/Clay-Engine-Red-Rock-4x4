@@ -1,7 +1,7 @@
 // Writes named meshes with plain attributes to a GLB.
 import fs from 'node:fs';
 export function write(file,meshes,extras){
-  const bin=[];let size=0;const g={asset:{version:'2.0',generator:'Rustwater tools',extras},scene:0,scenes:[{nodes:[]}],nodes:[],meshes:[],accessors:[],bufferViews:[],buffers:[]};
+  const bin=[];let size=0;const g={asset:{version:'2.0',generator:'Red Rock 4x4 tools',extras},scene:0,scenes:[{nodes:[]}],nodes:[],meshes:[],accessors:[],bufferViews:[],buffers:[]};
   const put=(arr,type,comp,target,bounds)=>{const b=Buffer.from(arr.buffer,arr.byteOffset,arr.byteLength);while(size%4){bin.push(Buffer.alloc(1));size++}g.bufferViews.push({buffer:0,byteOffset:size,byteLength:b.length,target});bin.push(b);size+=b.length;
     const w={SCALAR:1,VEC2:2,VEC3:3,VEC4:4}[type],a={bufferView:g.bufferViews.length-1,componentType:comp,count:arr.length/w,type};if(bounds){a.min=[1e9,1e9,1e9];a.max=[-1e9,-1e9,-1e9];for(let i=0;i<arr.length;i++){a.min[i%3]=Math.min(a.min[i%3],arr[i]);a.max[i%3]=Math.max(a.max[i%3],arr[i])}}g.accessors.push(a);return g.accessors.length-1};
   // Importers want whole triangles, so plain lists end in up to two empty points.
