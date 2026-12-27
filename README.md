@@ -2,11 +2,15 @@
 
 ![A blue VOID pickup crossing a creek in Red Rock 4x4](red-rock-4x4.png)
 
-Drive a four-wheel-drive pickup along Red Rock Canyon Trail. Follow the ruts through red sandstone, ease over ledges, and cross the creek where the trail disappears under the water. Press **Enter** to let the truck drive the route while you look around.
+Take the wheel of the VOID 4x4 and follow Red Rock Canyon Trail through deep ruts, sandstone ledges, and muddy creek crossings. Pick your line through the rocks, or switch on autopilot and enjoy the canyon views.
 
 ## Play
 
-Install [Clay](https://clayengine.com) and open the folder containing `clay.json` in Clay Launcher. The project includes the baked models, terrain, textures and 25 gameplay audio clips.
+Sign in to [Clay Launcher](https://clayengine.com) and search **Explore** for **Red Rock 4x4** by **seth**. The playable package is about 90 MB.
+
+## Run from source
+
+Open the folder containing `clay.json` in Clay Launcher. The project includes the baked models, terrain, textures and 25 gameplay audio clips.
 
 To run it from a terminal with Clay 0.5.10 installed, use
 
